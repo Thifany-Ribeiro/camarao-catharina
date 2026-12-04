@@ -181,3 +181,10 @@ O projeto disponibiliza arquivos JSON e scripts JavaScript para auxiliar na inse
 O projeto Camarão Catharina foi desenvolvido com o propósito de oferecer uma solução digital para a divulgação dos produtos empanados do microempreendedor.
 
 Por meio do desenvolvimento web e da integração com banco de dados, foram aplicados conhecimentos adquiridos durante o curso de Ciência da Computação.
+
+## 13. Link
+O sistema está disponível na internet por meio da plataforma Render.
+
+Link do site: https://camarao-catharina.onrender.com/inicio.html
+
+O acesso permite visualizar as páginas inicial, de produtos e de receitas sem precisar executar o projeto localmente.
