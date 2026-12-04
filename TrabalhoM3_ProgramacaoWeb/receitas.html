@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas | Camarão Catharina</title>
+    <link rel="stylesheet" href="css/receitas.css">
+</head>
+
+<body>
+
+<header class="cabecalho">
+    <div class="logo">Camarão Catharina</div>
+
+    <nav class="menu">
+        <a href="inicio.html">Início</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="receitas.html" class="ativo">Receitas</a>
+    </nav>
+</header>
+
+<main class="receitas">
+
+    <section class="introducao">
+        <h1>Receitas especiais</h1>
+        <p>Explore novas combinações e descubra maneiras deliciosas de preparar nossos produtos.</p>
+    </section>
+
+    <!-- FILTROS -->
+
+    <section class="filtros">
+        <h2>Encontre sua receita</h2>
+
+        <div class="categorias">
+            <button class="filtro ativo" data-categoria="todos">Todos</button>
+            <button class="filtro" data-categoria="camarao">Camarão</button>
+            <button class="filtro" data-categoria="peixe">Peixe</button>
+            <button class="filtro" data-categoria="siri">Siri</button>
+            <button class="filtro" data-categoria="lula">Lula</button>
+            <button class="filtro" data-categoria="frango">Frango</button>
+        </div>
+    </section>
+
+    <section class="lista-receitas" id="lista-receitas">
+    </section>
+
+</main>
+
+<footer class="rodape">
+    <p>© 2026 Camarão Catharina. Todos os direitos reservados.</p>
+</footer>
+
+<script src="javaScript/receitas.js"></script>
+
+</body>
+</html>

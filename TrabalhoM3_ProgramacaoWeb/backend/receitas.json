@@ -1,0 +1,1099 @@
+[
+  {
+    "produto": "Camarão Soltinho G",
+    "categoria": "camarao",
+    "nome": "1. Camarão crocante com risoto de limão-siciliano",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/risoto-camarao.jpg",
+    "ingredientes": [
+      "300 g de camarão soltinho G",
+      "1 xícara de arroz arbóreo",
+      "½ cebola picada",
+      "½ xícara de vinho branco seco",
+      "1 litro de caldo de legumes",
+      "50 g de parmesão",
+      "1 colher de manteiga",
+      "Raspas de limão-siciliano",
+      "Azeite, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme as instruções da embalagem.",
+      "Refogue a cebola no azeite e acrescente o arroz.",
+      "Adicione o vinho branco e mexa até evaporar.",
+      "Acrescente o caldo quente aos poucos, mexendo sempre.",
+      "Quando o arroz estiver cremoso e al dente, desligue o fogo.",
+      "Finalize com manteiga, parmesão e raspas de limão.",
+      "Sirva com os camarões por cima."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+soltinho"
+  },
+  {
+    "produto": "Camarão Soltinho G",
+    "categoria": "camarao",
+    "nome": "2. Tacos de camarão com guacamole e molho de manga",
+    "tempo": "30 minutos",
+    "porcoes": "4 tacos",
+    "imagem": "imagens/receitas/tacos-camarao.jpg",
+    "ingredientes": [
+      "300 g de camarão soltinho G",
+      "4 tortilhas pequenas",
+      "1 abacate maduro",
+      "½ manga em cubinhos",
+      "½ tomate picado",
+      "¼ de cebola roxa",
+      "Suco de 1 limão",
+      "Coentro, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme a embalagem.",
+      "Amasse o abacate com metade do suco de limão, sal e pimenta.",
+      "Misture a manga, o tomate, a cebola e o coentro.",
+      "Aqueça as tortilhas em uma frigideira.",
+      "Espalhe o guacamole sobre as tortilhas.",
+      "Acrescente os camarões e finalize com o molho de manga."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+soltinho"
+  },
+  {
+    "produto": "Camarão Soltinho G",
+    "categoria": "camarao",
+    "nome": "3. Camarão gratinado com creme de batata e queijo",
+    "tempo": "45 minutos",
+    "porcoes": "3 porções",
+    "imagem": "imagens/receitas/camarao-gratinado.jpg",
+    "ingredientes": [
+      "300 g de camarão soltinho G",
+      "3 batatas médias",
+      "½ caixa de creme de leite",
+      "½ xícara de leite",
+      "100 g de muçarela",
+      "30 g de parmesão",
+      "1 colher de manteiga",
+      "Alho, sal, pimenta e noz-moscada"
+    ],
+    "preparo": [
+      "Cozinhe as batatas e amasse até formar um purê.",
+      "Misture o leite, o creme de leite, a manteiga e os temperos.",
+      "Prepare os camarões conforme a embalagem.",
+      "Coloque metade do purê em um refratário.",
+      "Distribua os camarões e cubra com o restante do purê.",
+      "Finalize com os queijos e leve ao forno a 200 °C até gratinar."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+soltinho"
+  },
+  {
+    "produto": "Steak de tilápia",
+    "categoria": "peixe",
+    "nome": "1. Steak de tilápia com risoto de tomate seco",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/tilapia-risoto.jpg",
+    "ingredientes": [
+      "2 steaks de tilápia",
+      "1 xícara de arroz arbóreo",
+      "½ cebola picada",
+      "½ xícara de tomate seco",
+      "½ xícara de vinho branco",
+      "1 litro de caldo de legumes",
+      "50 g de parmesão",
+      "1 colher de manteiga"
+    ],
+    "preparo": [
+      "Prepare os steaks conforme a embalagem.",
+      "Refogue a cebola e acrescente o arroz.",
+      "Adicione o vinho branco e mexa até evaporar.",
+      "Coloque o caldo aos poucos até o arroz ficar cremoso.",
+      "Acrescente o tomate seco, a manteiga e o parmesão.",
+      "Sirva o risoto acompanhado dos steaks."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+steak+de+tilapia"
+  },
+  {
+    "produto": "Steak de tilápia",
+    "categoria": "peixe",
+    "nome": "2. Steak de tilápia com purê de mandioquinha",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/tilapia-pure.jpg",
+    "ingredientes": [
+      "2 steaks de tilápia",
+      "400 g de mandioquinha",
+      "½ xícara de leite",
+      "1 colher de manteiga",
+      "2 colheres de creme de leite",
+      "1 dente de alho",
+      "Sal, pimenta e cheiro-verde"
+    ],
+    "preparo": [
+      "Cozinhe a mandioquinha até ficar macia.",
+      "Amasse e misture com leite, manteiga e creme de leite.",
+      "Tempere com sal e pimenta.",
+      "Prepare os steaks conforme as instruções da embalagem.",
+      "Sirva sobre o purê e finalize com cheiro-verde."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+steak+de+tilapia"
+  },
+  {
+    "produto": "Steak de tilápia",
+    "categoria": "peixe",
+    "nome": "3. Steak de tilápia com molho de limão e alcaparras",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/tilapia-molho-limao.jpg",
+    "ingredientes": [
+      "2 steaks de tilápia",
+      "2 colheres de manteiga",
+      "1 colher de alcaparras",
+      "Suco de 1 limão",
+      "1 dente de alho picado",
+      "½ caixa de creme de leite",
+      "Salsinha, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os steaks conforme a embalagem.",
+      "Derreta a manteiga em uma panela e refogue o alho.",
+      "Acrescente as alcaparras e o suco de limão.",
+      "Adicione o creme de leite e misture em fogo baixo.",
+      "Tempere e finalize com salsinha.",
+      "Sirva o molho sobre os steaks."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+steak+de+tilapia"
+  },
+  {
+    "produto": "Filé de peixe",
+    "categoria": "peixe",
+    "nome": "1. Filé de peixe ao molho cremoso de ervas",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/file-peixe-molho.jpg",
+    "ingredientes": [
+      "2 filés de peixe",
+      "½ caixa de creme de leite",
+      "1 colher de manteiga",
+      "1 dente de alho",
+      "½ cebola picada",
+      "Suco de ½ limão",
+      "Salsinha e cebolinha",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os filés conforme as instruções da embalagem.",
+      "Refogue o alho e a cebola na manteiga.",
+      "Adicione o creme de leite e o suco de limão.",
+      "Acrescente as ervas e tempere.",
+      "Mexa em fogo baixo até formar um molho cremoso.",
+      "Sirva sobre os filés."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+file+de+peixe"
+  },
+  {
+    "produto": "Filé de peixe",
+    "categoria": "peixe",
+    "nome": "2. Filé de peixe ao leite de coco com legumes",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/file-peixe-coco.jpg",
+    "ingredientes": [
+      "2 filés de peixe",
+      "200 ml de leite de coco",
+      "1 tomate em rodelas",
+      "½ pimentão em tiras",
+      "½ cebola em rodelas",
+      "1 colher de azeite",
+      "Coentro, sal e pimenta"
+    ],
+    "preparo": [
+      "Refogue a cebola e o pimentão no azeite.",
+      "Acrescente o tomate e distribua os filés na panela.",
+      "Adicione o leite de coco e tempere.",
+      "Tampe e cozinhe em fogo baixo até o peixe ficar cozido.",
+      "Finalize com coentro e sirva quente."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+file+de+peixe"
+  },
+  {
+    "produto": "Filé de peixe",
+    "categoria": "peixe",
+    "nome": "3. Filé de peixe com crosta de parmesão",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/file-peixe-crosta.jpg",
+    "ingredientes": [
+      "2 filés de peixe",
+      "½ xícara de parmesão ralado",
+      "¼ xícara de farinha de rosca",
+      "1 colher de azeite",
+      "1 colher de mostarda",
+      "Raspas de limão",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os filés conforme a embalagem, deixando-os prontos para receber a cobertura.",
+      "Misture parmesão, farinha de rosca e raspas de limão.",
+      "Pincele uma camada fina de mostarda nos filés.",
+      "Distribua a mistura de parmesão por cima.",
+      "Leve ao forno até a cobertura dourar e o peixe estar cozido.",
+      "Sirva com legumes ou salada."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+file+de+peixe"
+  },
+  {
+    "produto": "Isca de tilápia crocante (sem cerveja no tempero)",
+    "categoria": "peixe",
+    "nome": "1. Isca de tilápia com molho tártaro caseiro",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-tilapia-tartar.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "½ xícara de maionese",
+      "1 colher de mostarda",
+      "2 colheres de picles picado",
+      "1 colher de suco de limão",
+      "Salsinha e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Misture a maionese, a mostarda e o suco de limão.",
+      "Acrescente os picles e a salsinha.",
+      "Tempere com pimenta e misture.",
+      "Sirva o molho com as iscas ainda quentes."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia+crocante"
+  },
+  {
+    "produto": "Isca de tilápia crocante (sem cerveja no tempero)",
+    "categoria": "peixe",
+    "nome": "2. Tacos de tilápia com creme de abacate",
+    "tempo": "30 minutos",
+    "porcoes": "4 tacos",
+    "imagem": "imagens/receitas/isca-tilapia-tacos.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "4 tortilhas",
+      "1 abacate pequeno",
+      "½ tomate picado",
+      "¼ de cebola roxa",
+      "Suco de 1 limão",
+      "Alface e coentro",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Amasse o abacate com limão e temperos.",
+      "Misture o tomate, a cebola e o coentro.",
+      "Aqueça as tortilhas.",
+      "Coloque o creme de abacate, a alface e as iscas.",
+      "Finalize com a mistura de tomate e sirva."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia+crocante"
+  },
+  {
+    "produto": "Isca de tilápia crocante (sem cerveja no tempero)",
+    "categoria": "peixe",
+    "nome": "3. Salada crocante de tilápia com molho de iogurte",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-tilapia-salada.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "1 xícara de alface",
+      "½ cenoura ralada",
+      "½ pepino em rodelas",
+      "½ xícara de tomate-cereja",
+      "1 pote de iogurte natural",
+      "Suco de ½ limão",
+      "Hortelã, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Misture o iogurte, o limão e a hortelã picada.",
+      "Tempere o molho com sal e pimenta.",
+      "Monte a salada com as folhas e os legumes.",
+      "Acrescente as iscas ainda quentes.",
+      "Finalize com o molho de iogurte."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia+crocante"
+  },
+  {
+    "produto": "Bolinho de peixe",
+    "categoria": "peixe",
+    "nome": "1. Bolinho de peixe com molho cremoso de alho",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-peixe-molho.jpg",
+    "ingredientes": [
+      "8 bolinhos de peixe",
+      "½ caixa de creme de leite",
+      "2 dentes de alho",
+      "1 colher de manteiga",
+      "1 colher de suco de limão",
+      "Salsinha, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Derreta a manteiga e doure o alho.",
+      "Acrescente o creme de leite e o limão.",
+      "Tempere e misture até formar um molho cremoso.",
+      "Finalize com salsinha e sirva com os bolinhos."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+peixe"
+  },
+  {
+    "produto": "Bolinho de peixe",
+    "categoria": "peixe",
+    "nome": "2. Bolinho de peixe com espaguete ao molho de tomate",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-peixe-massa.jpg",
+    "ingredientes": [
+      "8 bolinhos de peixe",
+      "200 g de espaguete",
+      "3 tomates maduros",
+      "½ cebola picada",
+      "2 dentes de alho",
+      "2 colheres de azeite",
+      "Manjericão, sal e pimenta",
+      "Parmesão ralado"
+    ],
+    "preparo": [
+      "Cozinhe o espaguete em água com sal até ficar al dente.",
+      "Refogue a cebola e o alho no azeite.",
+      "Acrescente os tomates picados e cozinhe até formar um molho.",
+      "Tempere e finalize com manjericão.",
+      "Prepare os bolinhos conforme a embalagem.",
+      "Sirva a massa com o molho e os bolinhos por cima."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+peixe"
+  },
+  {
+    "produto": "Bolinho de peixe",
+    "categoria": "peixe",
+    "nome": "3. Bolinho de peixe com purê de abóbora",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-peixe-pure.jpg",
+    "ingredientes": [
+      "8 bolinhos de peixe",
+      "400 g de abóbora cabotiá",
+      "1 colher de manteiga",
+      "3 colheres de creme de leite",
+      "½ cebola picada",
+      "Noz-moscada, sal e pimenta",
+      "Salsinha"
+    ],
+    "preparo": [
+      "Cozinhe a abóbora até ficar macia.",
+      "Amasse e misture com manteiga e creme de leite.",
+      "Refogue a cebola e incorpore ao purê.",
+      "Tempere com sal, pimenta e noz-moscada.",
+      "Prepare os bolinhos conforme a embalagem.",
+      "Sirva os bolinhos sobre o purê e finalize com salsinha."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+peixe"
+  },
+  {
+    "produto": "Bolinho de camarão",
+    "categoria": "camarao",
+    "nome": "1. Bolinho de camarão com molho cremoso de açafrão",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-molho-acafrao.jpg",
+    "ingredientes": [
+      "6 bolinhos de camarão",
+      "½ caixa de creme de leite",
+      "½ cebola picada",
+      "1 colher de manteiga",
+      "½ colher de cúrcuma",
+      "2 colheres de leite",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Refogue a cebola na manteiga.",
+      "Acrescente a cúrcuma e misture.",
+      "Adicione o creme de leite e o leite.",
+      "Tempere e mexa até ficar cremoso.",
+      "Sirva o molho acompanhando os bolinhos."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+camar%C3%A3o"
+  },
+  {
+    "produto": "Bolinho de camarão",
+    "categoria": "camarao",
+    "nome": "2. Bolinhos de camarão com salada mediterrânea",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-salada.jpg",
+    "ingredientes": [
+      "6 bolinhos de camarão",
+      "1 xícara de rúcula",
+      "½ xícara de tomate-cereja",
+      "½ pepino japonês",
+      "¼ de cebola roxa",
+      "2 colheres de azeite",
+      "1 colher de limão",
+      "1 colher de chá de mel"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Corte os tomates, o pepino e a cebola.",
+      "Misture azeite, limão e mel.",
+      "Monte a salada com a rúcula e os vegetais.",
+      "Regue com o molho e acrescente os bolinhos quentes."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+camar%C3%A3o"
+  },
+  {
+    "produto": "Bolinho de camarão",
+    "categoria": "camarao",
+    "nome": "3. Bolinhos de camarão ao molho de coco e ervas",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-coco.jpg",
+    "ingredientes": [
+      "6 bolinhos de camarão",
+      "200 ml de leite de coco",
+      "½ cebola picada",
+      "1 dente de alho",
+      "1 tomate picado",
+      "1 colher de azeite",
+      "Cheiro-verde",
+      "Sal, pimenta e páprica"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Refogue a cebola e o alho no azeite.",
+      "Acrescente o tomate e cozinhe até amolecer.",
+      "Adicione o leite de coco e os temperos.",
+      "Cozinhe por 5 minutos em fogo baixo.",
+      "Finalize com cheiro-verde e sirva com os bolinhos."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+camar%C3%A3o"
+  },
+  {
+    "produto": "Bolinho de siri",
+    "categoria": "siri",
+    "nome": "1. Bolinho de siri com creme de queijo e ervas",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-siri-creme.jpg",
+    "ingredientes": [
+      "8 bolinhos de siri",
+      "100 g de cream cheese",
+      "2 colheres de creme de leite",
+      "1 colher de parmesão",
+      "Suco de ½ limão",
+      "Salsinha e pimenta"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Misture o cream cheese com o creme de leite.",
+      "Acrescente o parmesão e o suco de limão.",
+      "Tempere com pimenta e salsinha.",
+      "Sirva o creme como acompanhamento dos bolinhos."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+siri"
+  },
+  {
+    "produto": "Bolinho de siri",
+    "categoria": "siri",
+    "nome": "2. Bolinho de siri com molho de coco e pimenta suave",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-siri-coco.jpg",
+    "ingredientes": [
+      "8 bolinhos de siri",
+      "150 ml de leite de coco",
+      "½ cebola picada",
+      "1 tomate picado",
+      "1 colher de azeite",
+      "½ pimenta dedo-de-moça sem sementes",
+      "Coentro e sal"
+    ],
+    "preparo": [
+      "Refogue a cebola e o tomate no azeite.",
+      "Adicione o leite de coco e a pimenta.",
+      "Tempere com sal e deixe reduzir levemente.",
+      "Prepare os bolinhos conforme a embalagem.",
+      "Finalize o molho com coentro.",
+      "Sirva os bolinhos com o molho quente."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+siri"
+  },
+  {
+    "produto": "Bolinho de siri",
+    "categoria": "siri",
+    "nome": "3. Bolinho de siri com salada tropical e molho cítrico",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/bolinho-siri-salada.jpg",
+    "ingredientes": [
+      "8 bolinhos de siri",
+      "1 xícara de folhas verdes",
+      "½ manga em tiras",
+      "½ cenoura ralada",
+      "½ pepino em rodelas",
+      "2 colheres de azeite",
+      "Suco de 1 limão",
+      "1 colher de mel"
+    ],
+    "preparo": [
+      "Prepare os bolinhos conforme a embalagem.",
+      "Disponha as folhas em uma travessa.",
+      "Acrescente a manga, a cenoura e o pepino.",
+      "Misture azeite, limão e mel para fazer o molho.",
+      "Regue a salada e sirva com os bolinhos."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+bolinho+de+siri"
+  },
+  {
+    "produto": "Casquinha de siri",
+    "categoria": "siri",
+    "nome": "1. Casquinha de siri gratinada com parmesão",
+    "tempo": "30 minutos",
+    "porcoes": "4 porções",
+    "imagem": "imagens/receitas/casquinha-siri.jpg",
+    "ingredientes": [
+      "4 porções de casquinha de siri",
+      "½ xícara de requeijão",
+      "½ xícara de parmesão",
+      "2 colheres de farinha de rosca",
+      "1 colher de azeite",
+      "Suco de ½ limão",
+      "Cheiro-verde"
+    ],
+    "preparo": [
+      "Prepare as casquinhas conforme a embalagem.",
+      "Misture o requeijão com limão e cheiro-verde.",
+      "Distribua a mistura sobre as porções.",
+      "Combine o parmesão com a farinha de rosca.",
+      "Espalhe a cobertura e leve ao forno até dourar."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+casquinha+de+siri"
+  },
+  {
+    "produto": "Casquinha de siri",
+    "categoria": "siri",
+    "nome": "2. Casquinha de siri com risoto de limão",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/casquinha-siri-risoto.jpg",
+    "ingredientes": [
+      "2 porções de casquinha de siri",
+      "1 xícara de arroz arbóreo",
+      "½ cebola picada",
+      "½ xícara de vinho branco",
+      "1 litro de caldo de legumes",
+      "40 g de parmesão",
+      "1 colher de manteiga",
+      "Raspas de limão"
+    ],
+    "preparo": [
+      "Prepare as casquinhas conforme a embalagem.",
+      "Refogue a cebola e acrescente o arroz.",
+      "Adicione o vinho e mexa até evaporar.",
+      "Acrescente o caldo aos poucos até o arroz ficar cremoso.",
+      "Finalize com manteiga, parmesão e limão.",
+      "Sirva com as casquinhas."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+casquinha+de+siri"
+  },
+  {
+    "produto": "Casquinha de siri",
+    "categoria": "siri",
+    "nome": "3. Casquinha de siri com purê de batata-doce",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/casquinha-siri-pure.jpg",
+    "ingredientes": [
+      "2 porções de casquinha de siri",
+      "400 g de batata-doce",
+      "½ xícara de leite",
+      "1 colher de manteiga",
+      "2 colheres de creme de leite",
+      "Sal e noz-moscada"
+    ],
+    "preparo": [
+      "Cozinhe a batata-doce até ficar macia.",
+      "Amasse e misture com leite e manteiga.",
+      "Acrescente o creme de leite e tempere.",
+      "Prepare as casquinhas conforme a embalagem.",
+      "Sirva as casquinhas com o purê e finalize com ervas."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+casquinha+de+siri"
+  },
+  {
+    "produto": "Lula",
+    "categoria": "lula",
+    "nome": "1. Lula crocante com risoto de limão",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/lula-risoto.jpg",
+    "ingredientes": [
+      "300 g de lula",
+      "1 xícara de arroz arbóreo",
+      "½ cebola picada",
+      "½ xícara de vinho branco",
+      "1 litro de caldo de legumes",
+      "40 g de parmesão",
+      "1 colher de manteiga",
+      "Raspas de limão"
+    ],
+    "preparo": [
+      "Prepare a lula conforme as instruções da embalagem.",
+      "Refogue a cebola e acrescente o arroz.",
+      "Adicione o vinho e mexa até evaporar.",
+      "Acrescente o caldo aos poucos.",
+      "Finalize o risoto com manteiga, parmesão e limão.",
+      "Sirva com a lula por cima."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+lula"
+  },
+  {
+    "produto": "Lula",
+    "categoria": "lula",
+    "nome": "2. Lula com espaguete ao molho de tomate e manjericão",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/lula-massa.jpg",
+    "ingredientes": [
+      "300 g de lula",
+      "200 g de espaguete",
+      "3 tomates maduros",
+      "2 dentes de alho",
+      "½ cebola",
+      "2 colheres de azeite",
+      "Manjericão e parmesão",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Cozinhe o espaguete até ficar al dente.",
+      "Refogue o alho e a cebola no azeite.",
+      "Adicione os tomates picados e cozinhe até formar o molho.",
+      "Prepare a lula conforme a embalagem.",
+      "Misture a massa ao molho e acrescente o manjericão.",
+      "Sirva com a lula e parmesão."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+lula"
+  },
+  {
+    "produto": "Lula",
+    "categoria": "lula",
+    "nome": "3. Salada mediterrânea com lula e molho cítrico",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/lula-salada.jpg",
+    "ingredientes": [
+      "300 g de lula",
+      "1 xícara de folhas verdes",
+      "½ xícara de tomate-cereja",
+      "½ pepino",
+      "¼ de cebola roxa",
+      "2 colheres de azeite",
+      "Suco de 1 limão",
+      "Orégano, sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare a lula conforme a embalagem.",
+      "Lave e corte os vegetais.",
+      "Misture azeite, limão, orégano, sal e pimenta.",
+      "Monte a salada com as folhas e os vegetais.",
+      "Acrescente a lula e finalize com o molho cítrico."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+lula"
+  },
+  {
+    "produto": "Isca de tilápia",
+    "categoria": "peixe",
+    "nome": "1. Isca de tilápia com molho de maracujá",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-tilapia-molho.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "Polpa de 1 maracujá",
+      "½ caixa de creme de leite",
+      "1 colher de manteiga",
+      "1 colher de mel",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Derreta a manteiga em uma panela.",
+      "Acrescente a polpa de maracujá e o mel.",
+      "Adicione o creme de leite e misture em fogo baixo.",
+      "Tempere e sirva o molho acompanhando as iscas."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia"
+  },
+  {
+    "produto": "Isca de tilápia",
+    "categoria": "peixe",
+    "nome": "2. Isca de tilápia com purê de batata e alho assado",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-tilapia-pure.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "3 batatas médias",
+      "1 cabeça de alho",
+      "½ xícara de leite",
+      "1 colher de manteiga",
+      "2 colheres de creme de leite",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Asse a cabeça de alho embrulhada em papel-alumínio até ficar macia.",
+      "Cozinhe as batatas e amasse.",
+      "Misture leite, manteiga, creme de leite e o alho assado amassado.",
+      "Tempere e reserve.",
+      "Prepare as iscas conforme a embalagem.",
+      "Sirva sobre o purê ainda quente."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia"
+  },
+  {
+    "produto": "Isca de tilápia",
+    "categoria": "peixe",
+    "nome": "3. Wrap de tilápia com molho de iogurte",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-tilapia-wrap.jpg",
+    "ingredientes": [
+      "300 g de isca de tilápia",
+      "2 tortilhas grandes",
+      "1 pote de iogurte natural",
+      "1 cenoura ralada",
+      "Folhas de alface",
+      "½ pepino em tiras",
+      "Suco de ½ limão",
+      "Hortelã e sal"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Misture o iogurte com limão, hortelã e sal.",
+      "Aqueça as tortilhas.",
+      "Distribua a alface, a cenoura e o pepino.",
+      "Acrescente as iscas e o molho.",
+      "Enrole os wraps e sirva."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+tilapia"
+  },
+  {
+    "produto": "Isca de peixe",
+    "categoria": "peixe",
+    "nome": "1. Bowl de peixe com arroz e legumes",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-peixe-bowl.jpg",
+    "ingredientes": [
+      "300 g de isca de peixe",
+      "1 xícara de arroz cozido",
+      "½ cenoura ralada",
+      "½ pepino em rodelas",
+      "½ abacate em fatias",
+      "2 colheres de shoyu",
+      "1 colher de gergelim",
+      "Cebolinha"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Divida o arroz em duas tigelas.",
+      "Distribua a cenoura, o pepino e o abacate.",
+      "Acrescente as iscas de peixe.",
+      "Regue com shoyu e finalize com gergelim e cebolinha."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+peixe"
+  },
+  {
+    "produto": "Isca de peixe",
+    "categoria": "peixe",
+    "nome": "2. Isca de peixe com batatas rústicas e molho de ervas",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-peixe-batata.jpg",
+    "ingredientes": [
+      "300 g de isca de peixe",
+      "3 batatas médias",
+      "2 colheres de azeite",
+      "1 colher de páprica",
+      "½ pote de iogurte natural",
+      "Suco de ½ limão",
+      "Salsinha e cebolinha",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Corte as batatas em gomos.",
+      "Tempere com azeite, páprica, sal e pimenta.",
+      "Asse a 200 °C até dourar e ficar macia.",
+      "Misture o iogurte com limão e ervas.",
+      "Prepare as iscas conforme a embalagem.",
+      "Sirva com as batatas e o molho de ervas."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+peixe"
+  },
+  {
+    "produto": "Isca de peixe",
+    "categoria": "peixe",
+    "nome": "3. Sanduíche de peixe com coleslaw e molho especial",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/isca-peixe-sanduiche.jpg",
+    "ingredientes": [
+      "300 g de isca de peixe",
+      "2 pães de hambúrguer",
+      "1 xícara de repolho fatiado",
+      "½ cenoura ralada",
+      "3 colheres de maionese",
+      "1 colher de mostarda",
+      "Suco de ½ limão",
+      "Alface e picles"
+    ],
+    "preparo": [
+      "Misture o repolho, a cenoura, a maionese, a mostarda e o limão.",
+      "Prepare as iscas conforme a embalagem.",
+      "Aqueça levemente os pães.",
+      "Coloque alface e a salada de repolho na base do pão.",
+      "Acrescente as iscas e os picles.",
+      "Feche o sanduíche e sirva."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+peixe"
+  },
+  {
+    "produto": "Camarão crocante 60/70 peças por kg",
+    "categoria": "camarao",
+    "nome": "1. Camarão crocante com penne ao molho rosé",
+    "tempo": "35 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-crocante-pasta.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 60/70",
+      "200 g de penne",
+      "½ caixa de creme de leite",
+      "½ xícara de molho de tomate",
+      "½ cebola picada",
+      "1 colher de manteiga",
+      "Parmesão e manjericão"
+    ],
+    "preparo": [
+      "Cozinhe o penne até ficar al dente.",
+      "Refogue a cebola na manteiga.",
+      "Acrescente o molho de tomate e o creme de leite.",
+      "Mexa até formar um molho rosé.",
+      "Prepare os camarões conforme a embalagem.",
+      "Sirva com a massa, parmesão e manjericão."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante"
+  },
+  {
+    "produto": "Camarão crocante 60/70 peças por kg",
+    "categoria": "camarao",
+    "nome": "2. Bowl de camarão com arroz cremoso e legumes",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-crocante-bowl.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 60/70",
+      "1 xícara de arroz cozido",
+      "½ cenoura ralada",
+      "½ pepino em rodelas",
+      "½ abacate",
+      "2 colheres de cream cheese",
+      "1 colher de shoyu",
+      "Gergelim e cebolinha"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme a embalagem.",
+      "Misture o arroz com o cream cheese.",
+      "Distribua o arroz em duas tigelas.",
+      "Acrescente a cenoura, o pepino e o abacate.",
+      "Coloque os camarões por cima.",
+      "Finalize com shoyu, gergelim e cebolinha."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante"
+  },
+  {
+    "produto": "Camarão crocante 60/70 peças por kg",
+    "categoria": "camarao",
+    "nome": "3. Camarão crocante com molho agridoce de laranja",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-crocante-molho.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 60/70",
+      "Suco de 2 laranjas",
+      "1 colher de mel",
+      "1 colher de molho shoyu",
+      "1 colher de amido de milho",
+      "½ xícara de água",
+      "Gergelim e cebolinha"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme a embalagem.",
+      "Em uma panela, coloque o suco de laranja, o mel e o shoyu.",
+      "Misture o amido com a água e acrescente à panela.",
+      "Cozinhe mexendo até engrossar.",
+      "Sirva o molho separado para preservar a crocância.",
+      "Finalize os camarões com gergelim e cebolinha."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante"
+  },
+  {
+    "produto": "Camarão crocante 30/40 peças por kg",
+    "categoria": "camarao",
+    "nome": "1. Camarão crocante com risoto de parmesão",
+    "tempo": "40 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-3040-risoto.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 30/40",
+      "1 xícara de arroz arbóreo",
+      "½ cebola picada",
+      "½ xícara de vinho branco",
+      "1 litro de caldo de legumes",
+      "60 g de parmesão",
+      "1 colher de manteiga"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme a embalagem.",
+      "Refogue a cebola e acrescente o arroz.",
+      "Adicione o vinho e mexa até evaporar.",
+      "Acrescente o caldo aos poucos até o arroz ficar cremoso.",
+      "Finalize com manteiga e parmesão.",
+      "Sirva com os camarões por cima."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante+30%2F40"
+  },
+  {
+    "produto": "Camarão crocante 30/40 peças por kg",
+    "categoria": "camarao",
+    "nome": "2. Salada de camarão com manga e molho de maracujá",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-3040-salada.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 30/40",
+      "1 xícara de folhas verdes",
+      "½ manga em cubos",
+      "½ pepino em rodelas",
+      "Polpa de 1 maracujá",
+      "2 colheres de azeite",
+      "1 colher de mel",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare os camarões conforme a embalagem.",
+      "Monte a salada com as folhas, a manga e o pepino.",
+      "Misture a polpa de maracujá com azeite e mel.",
+      "Tempere o molho com sal e pimenta.",
+      "Acrescente os camarões sobre a salada.",
+      "Sirva com o molho à parte."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante+30%2F40"
+  },
+  {
+    "produto": "Camarão crocante 30/40 peças por kg",
+    "categoria": "camarao",
+    "nome": "3. Camarão crocante com molho de coco e curry",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/camarao-3040-coco.jpg",
+    "ingredientes": [
+      "300 g de camarão crocante 30/40",
+      "200 ml de leite de coco",
+      "½ cebola picada",
+      "1 dente de alho",
+      "1 colher de chá de curry",
+      "1 colher de azeite",
+      "Coentro e sal"
+    ],
+    "preparo": [
+      "Refogue a cebola e o alho no azeite.",
+      "Acrescente o curry e misture.",
+      "Adicione o leite de coco e tempere.",
+      "Cozinhe em fogo baixo até engrossar levemente.",
+      "Prepare os camarões conforme a embalagem.",
+      "Sirva o molho à parte e finalize com coentro."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+camar%C3%A3o+crocante+30%2F40"
+  },
+  {
+    "produto": "Isca de frango crocante (temperada na cerveja)",
+    "categoria": "frango",
+    "nome": "1. Isca de frango com molho de mostarda e mel",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/frango-molho-mostarda.jpg",
+    "ingredientes": [
+      "300 g de isca de frango crocante",
+      "2 colheres de mostarda",
+      "1 colher de mel",
+      "3 colheres de creme de leite",
+      "1 colher de suco de limão",
+      "Sal e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Misture a mostarda, o mel e o creme de leite.",
+      "Acrescente o suco de limão.",
+      "Tempere com sal e pimenta.",
+      "Sirva o molho em um recipiente separado."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+frango+crocante"
+  },
+  {
+    "produto": "Isca de frango crocante (temperada na cerveja)",
+    "categoria": "frango",
+    "nome": "2. Wrap de frango crocante com molho de iogurte",
+    "tempo": "25 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/frango-wrap.jpg",
+    "ingredientes": [
+      "300 g de isca de frango crocante",
+      "2 tortilhas grandes",
+      "1 pote de iogurte natural",
+      "1 cenoura ralada",
+      "Folhas de alface",
+      "½ pepino em tiras",
+      "Suco de ½ limão",
+      "Hortelã e sal"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Misture o iogurte com limão, hortelã e sal.",
+      "Aqueça as tortilhas.",
+      "Distribua a alface, a cenoura e o pepino.",
+      "Acrescente as iscas e o molho.",
+      "Enrole e sirva imediatamente."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+frango+crocante"
+  },
+  {
+    "produto": "Isca de frango crocante (temperada na cerveja)",
+    "categoria": "frango",
+    "nome": "3. Frango crocante com molho de parmesão",
+    "tempo": "30 minutos",
+    "porcoes": "2 porções",
+    "imagem": "imagens/receitas/frango-parmesao.jpg",
+    "ingredientes": [
+      "300 g de isca de frango crocante",
+      "½ caixa de creme de leite",
+      "50 g de parmesão ralado",
+      "1 colher de manteiga",
+      "1 dente de alho picado",
+      "½ xícara de leite",
+      "Noz-moscada e pimenta"
+    ],
+    "preparo": [
+      "Prepare as iscas conforme a embalagem.",
+      "Derreta a manteiga e refogue o alho.",
+      "Adicione o leite e o creme de leite.",
+      "Acrescente o parmesão e mexa até derreter.",
+      "Tempere com noz-moscada e pimenta.",
+      "Sirva o molho à parte para manter as iscas crocantes."
+    ],
+    "linkYoutube": "https://www.youtube.com/results?search_query=receitas+com+isca+de+frango+crocante"
+  }
+]

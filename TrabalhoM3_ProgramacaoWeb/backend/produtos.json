@@ -1,0 +1,116 @@
+[
+  {
+    "nome": "Camarão soltinho G",
+    "categoria": "camarao",
+    "descricao": "Caixa com 25 pacotes (500g)",
+    "tipo": "Empanado",
+    "preco": 30,
+    "imagem": "imagens/produtos/camarao-soltinho-g.jpeg"
+  },
+  {
+    "nome": "Steak de tilápia", 
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 45,
+    "imagem": "imagens/produtos/steak-de-tilapia.jpeg"
+  },
+  {
+    "nome": "Filé de peixe",
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 40,
+    "imagem": "imagens/produtos/file-de-peixe.jpeg"
+  },
+  {
+    "nome": "Lula",
+    "categoria": "lula",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 24,
+    "imagem": "imagens/produtos/lula.jpeg"
+  },
+  {
+    "nome": "Isca de tilápia",
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 26,
+    "imagem": "imagens/produtos/isca-de-tilapia.jpeg"
+  },
+  {
+    "nome": "Isca de peixe",
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 16,
+    "imagem": "imagens/produtos/isca-de-peixe.jpeg"
+  },
+  {
+    "nome": "Camarão crocante 60/70 peças por kg",
+    "categoria": "camarao",
+    "descricao": "Camarões cultivo selecionados em média 60/70 peças por kg, temperados e empanados na farinha panko.",
+    "tipo": "Empanado",
+    "preco": 37,
+    "unidade": "kg",
+    "imagem": "imagens/produtos/camarao-crocante-60-70-pecas-por-kg.jpeg"
+  },
+  {
+    "nome": "Camarão crocante 30/40 peças por kg",
+    "categoria": "camarao",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 50,
+    "unidade": "kg",
+    "imagem": "imagens/produtos/camarao-crocante-30-40-pecas-por-kg.jpeg"
+  },
+  {
+    "nome": "Isca de frango crocante (temperada na cerveja)",
+    "categoria": "frango",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 17,
+    "imagem": "imagens/produtos/isca-de-frango-crocante-temperada-na-cerveja.jpeg"
+  },
+  {
+    "nome": "Isca de tilápia crocante (sem cerveja no tempero)",
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 28,
+    "imagem": "imagens/produtos/isca-de-tilapia-crocante-sem-cerveja-no-tempero.jpeg"
+  },
+  {
+    "nome": "Bolinho de peixe",
+    "categoria": "peixe",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 20,
+    "imagem": "imagens/produtos/bolinho-de-peixe.jpeg"
+  },
+  {
+    "nome": "Bolinho de camarão",
+    "categoria": "camarao",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 21,
+    "imagem": "imagens/produtos/bolinho-de-camarao.jpeg"
+  },
+  {
+    "nome": "Bolinho de siri",
+    "categoria": "siri",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 21,
+    "imagem": "imagens/produtos/bolinho-de-siri.jpeg"
+  },
+  {
+    "nome": "Casquinha de siri",
+    "categoria": "siri",
+    "descricao": "Detalhes a informar.",
+    "tipo": "Empanado",
+    "preco": 22,
+    "imagem": "imagens/produtos/casquinha-de-siri.jpeg"
+  }
+]
